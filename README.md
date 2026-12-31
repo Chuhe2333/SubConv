@@ -1,6 +1,6 @@
-# SubConv
+<h1 align="center">SubConv</h1>
 
-**中文** | [English](./README_EN.md)
+<p align="center"><strong>中文</strong> | <a href="./README_EN.md">English</a></p>
 
 基于 **Subconverter** 的极简远程订阅转换配置，采用 **绕过局域网及中国大陆（白名单）** 分流策略。
 

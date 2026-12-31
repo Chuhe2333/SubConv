@@ -1,6 +1,6 @@
-# SubConv
+<h1 align="center">SubConv</h1>
 
-[中文](./README.md) | **English**
+<p align="center"><a href="./README.md">简体中文</a> | <strong>English</strong></p>
 
 A minimalist remote configuration for **Subconverter**, using a **Bypass LAN & Mainland China (whitelist)** routing strategy.
 
